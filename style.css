@@ -1,0 +1,114 @@
+/* Reset Margin & Padding dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Styling Judul H1 */
+h1 {
+    text-align: center;
+    padding: 10px;
+    background-color: #f1f1f1;
+}
+
+/* --- HEADER BANNER --- */
+.header-banner {
+    width: 100%;
+    /* Atur tinggi sesuai kebutuhan proporsi gambar */
+    height: auto; 
+}
+.banner-img {
+    width: 100%;
+    display: block;
+}
+
+/* --- NAVIGATION BAR (Flexbox) --- */
+.navbar {
+    background-color: #a0a0a0; /* Warna abu-abu latar navigasi */
+    padding: 15px 30px;
+}
+.navbar ul {
+    /* Menggunakan Flexbox untuk navigasi */
+    display: flex; 
+    justify-content: flex-end; /* Mendorong menu ke sisi kanan */
+    list-style-type: none;
+}
+.navbar li {
+    margin-left: 20px;
+}
+.navbar a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* --- MAIN CONTENT (Flexbox 2 Kolom) --- */
+.content-container {
+    /* Menggunakan Flexbox untuk membagi 2 kolom */
+    display: flex; 
+    /* Agar tinggi kolom kiri dan kanan sama (stretch) */
+    align-items: stretch; 
+}
+
+/* Kolom Kiri: Biodata */
+.biodata-col {
+    flex: 1; /* Mengambil proporsi 1 bagian ruang */
+    background-color: #92d3d3; /* Warna tosca lembut */
+    padding: 20px;
+}
+.biodata-col h2 {
+    margin-bottom: 15px;
+}
+.profile-img {
+    width: 150px; /* Sesuaikan ukuran foto */
+    display: block;
+    margin-bottom: 15px;
+}
+.biodata-col p {
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 5px;
+}
+
+/* Kolom Kanan: Pengalaman Kerja */
+.pengalaman-col {
+    flex: 2.5; /* Mengambil proporsi lebih lebar (2.5 bagian) */
+    background-color: #ffffff;
+    padding: 20px;
+}
+.pengalaman-col h2 {
+    margin-bottom: 15px;
+}
+
+/* --- TABEL PENGALAMAN --- */
+.tabel-pengalaman {
+    width: 100%;
+    border-collapse: collapse; /* Menghilangkan jarak antar border */
+    text-align: left;
+}
+.tabel-pengalaman th, .tabel-pengalaman td {
+    padding: 8px 10px;
+}
+/* Meniru gaya selang-seling warna pada tabel di gambar */
+.tabel-pengalaman th {
+    /* Bagian header tabel tidak memiliki warna latar di gambar, tapi jika ingin disamakan dengan row bawahnya bisa diubah */
+    border-bottom: 1px solid #ccc;
+}
+.row-light {
+    background-color: #d1eded; /* Warna biru-hijau sangat muda */
+}
+.row-dark {
+    background-color: #a8e0e0; /* Warna biru-hijau sedikit lebih gelap */
+}
+
+/* --- FOOTER --- */
+.footer {
+    background-color: #a0a0a0;
+    color: black;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+}
